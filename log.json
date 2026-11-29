@@ -263,5 +263,27 @@
     "reviews": [],
     "notes": "",
     "doc": "https://claude.ai/artifact/YaeC6ZmoLMZ8wuJES9DKig"
+  },
+  {
+    "id": "cpp-crtp-static-polymorphism",
+    "title": "CRTP와 정적 다형성",
+    "track": "cpp",
+    "taught": "2026-11-29",
+    "status": "unrated",
+    "next_review": "2026-12-13",
+    "reviews": [],
+    "notes": "",
+    "doc": "https://claude.ai/artifact/FwLeCgwfWnZuDi5T9ey3Kp"
+  },
+  {
+    "id": "design-matchmaking-mmr",
+    "title": "매치메이킹 큐와 MMR 범위 확장",
+    "track": "design",
+    "taught": "2026-11-29",
+    "status": "unrated",
+    "next_review": "2026-12-13",
+    "reviews": [],
+    "notes": "",
+    "doc": "https://claude.ai/artifact/FwLeCgwfWnZuDi5T9ey3Kp"
   }
 ]
