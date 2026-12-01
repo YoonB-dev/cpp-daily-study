@@ -16,3 +16,4 @@
 | 2026-11-28 | 스핀락과 읽기/쓰기 락(shared_mutex) · 예약 작업 처리: JobTimer와 타이머 휠 | [Claude Docs](https://claude.ai/artifact/YaeC6ZmoLMZ8wuJES9DKig) |
 | 2026-11-29 | CRTP와 정적 다형성 · 매치메이킹 큐와 MMR 범위 확장 | [Claude Docs](https://claude.ai/artifact/FwLeCgwfWnZuDi5T9ey3Kp) |
 | 2026-11-30 | std::pmr 다형 할당자와 아레나 · 상태 동기화: 스냅샷·델타 압축과 dirty 플래그 | [Claude Docs](https://claude.ai/artifact/1z5RnjQQMq3T4CMtrveWns) |
+| 2026-12-01 | MPSC lock-free 큐 · 아이템 거래와 DB 트랜잭션 | [Claude Docs](https://claude.ai/artifact/URGQgfaLS39jfLhcC75AMC) |

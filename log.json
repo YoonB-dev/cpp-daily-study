@@ -30,8 +30,10 @@
     "track": "cpp",
     "taught": "2026-11-17",
     "status": "unrated",
-    "next_review": "2026-12-01",
-    "reviews": [],
+    "next_review": null,
+    "reviews": [
+      "2026-12-01"
+    ],
     "notes": "",
     "doc": "https://claude.ai/artifact/6sFHVZxEBPv4Mfxduxkhcn"
   },
@@ -41,8 +43,10 @@
     "track": "design",
     "taught": "2026-11-17",
     "status": "weak",
-    "next_review": "2026-12-01",
-    "reviews": [],
+    "next_review": "2026-12-15",
+    "reviews": [
+      "2026-12-01"
+    ],
     "notes": "2026-11-18 질문: '프레이밍된 패킷'이 정확히 무슨 뜻인가? (TCP 바이트 스트림에서 size 헤더로 패킷 하나만큼 잘라낸 [size][id][body] 덩어리)",
     "doc": "https://claude.ai/artifact/6sFHVZxEBPv4Mfxduxkhcn"
   },
@@ -309,5 +313,27 @@
     "reviews": [],
     "notes": "",
     "doc": "https://claude.ai/artifact/1z5RnjQQMq3T4CMtrveWns"
+  },
+  {
+    "id": "cpp-mpsc-lockfree-queue",
+    "title": "MPSC lock-free 큐 (Vyukov 방식)",
+    "track": "cpp",
+    "taught": "2026-12-01",
+    "status": "unrated",
+    "next_review": "2026-12-15",
+    "reviews": [],
+    "notes": "",
+    "doc": "https://claude.ai/artifact/URGQgfaLS39jfLhcC75AMC"
+  },
+  {
+    "id": "design-item-trade-transaction",
+    "title": "아이템 거래와 DB 트랜잭션 (복사·증발 방지)",
+    "track": "design",
+    "taught": "2026-12-01",
+    "status": "unrated",
+    "next_review": "2026-12-15",
+    "reviews": [],
+    "notes": "",
+    "doc": "https://claude.ai/artifact/URGQgfaLS39jfLhcC75AMC"
   }
 ]
