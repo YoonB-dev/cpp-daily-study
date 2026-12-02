@@ -17,3 +17,4 @@
 | 2026-11-29 | CRTP와 정적 다형성 · 매치메이킹 큐와 MMR 범위 확장 | [Claude Docs](https://claude.ai/artifact/FwLeCgwfWnZuDi5T9ey3Kp) |
 | 2026-11-30 | std::pmr 다형 할당자와 아레나 · 상태 동기화: 스냅샷·델타 압축과 dirty 플래그 | [Claude Docs](https://claude.ai/artifact/1z5RnjQQMq3T4CMtrveWns) |
 | 2026-12-01 | MPSC lock-free 큐 · 아이템 거래와 DB 트랜잭션 | [Claude Docs](https://claude.ai/artifact/URGQgfaLS39jfLhcC75AMC) |
+| 2026-12-02 | std::function과 타입 소거 · 무중단 배포와 핫픽스 | [Claude Docs](https://claude.ai/artifact/AKQfxGdE3my9ffvHfv2ZFn) |

@@ -56,8 +56,10 @@
     "track": "cpp",
     "taught": "2026-11-18",
     "status": "unrated",
-    "next_review": "2026-12-02",
-    "reviews": [],
+    "next_review": null,
+    "reviews": [
+      "2026-12-02"
+    ],
     "notes": "",
     "doc": "https://claude.ai/artifact/JNbrS9MuToUaASJBUAtoup"
   },
@@ -67,8 +69,10 @@
     "track": "design",
     "taught": "2026-11-18",
     "status": "unrated",
-    "next_review": "2026-12-02",
-    "reviews": [],
+    "next_review": null,
+    "reviews": [
+      "2026-12-02"
+    ],
     "notes": "",
     "doc": "https://claude.ai/artifact/JNbrS9MuToUaASJBUAtoup"
   },
@@ -335,5 +339,27 @@
     "reviews": [],
     "notes": "",
     "doc": "https://claude.ai/artifact/URGQgfaLS39jfLhcC75AMC"
+  },
+  {
+    "id": "cpp-std-function-type-erasure",
+    "title": "std::function과 타입 소거",
+    "track": "cpp",
+    "taught": "2026-12-02",
+    "status": "unrated",
+    "next_review": "2026-12-16",
+    "reviews": [],
+    "notes": "",
+    "doc": "https://claude.ai/artifact/AKQfxGdE3my9ffvHfv2ZFn"
+  },
+  {
+    "id": "design-zero-downtime-hotfix",
+    "title": "무중단 배포와 핫픽스 (핫 리로드·킬 스위치·롤링 업데이트)",
+    "track": "design",
+    "taught": "2026-12-02",
+    "status": "unrated",
+    "next_review": "2026-12-16",
+    "reviews": [],
+    "notes": "",
+    "doc": "https://claude.ai/artifact/AKQfxGdE3my9ffvHfv2ZFn"
   }
 ]
