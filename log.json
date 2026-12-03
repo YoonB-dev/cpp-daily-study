@@ -82,8 +82,10 @@
     "track": "cpp",
     "taught": "2026-11-19",
     "status": "unrated",
-    "next_review": "2026-12-03",
-    "reviews": [],
+    "next_review": null,
+    "reviews": [
+      "2026-12-03"
+    ],
     "notes": "",
     "doc": "https://claude.ai/artifact/6NrJDQzZ3Em5yxGsEGktiy"
   },
@@ -93,8 +95,10 @@
     "track": "design",
     "taught": "2026-11-19",
     "status": "unrated",
-    "next_review": "2026-12-03",
-    "reviews": [],
+    "next_review": null,
+    "reviews": [
+      "2026-12-03"
+    ],
     "notes": "",
     "doc": "https://claude.ai/artifact/6NrJDQzZ3Em5yxGsEGktiy"
   },
@@ -361,5 +365,27 @@
     "reviews": [],
     "notes": "",
     "doc": "https://claude.ai/artifact/AKQfxGdE3my9ffvHfv2ZFn"
+  },
+  {
+    "id": "cpp-alignment-padding-aliasing",
+    "title": "메모리 정렬·패딩과 strict aliasing",
+    "track": "cpp",
+    "taught": "2026-12-03",
+    "status": "unrated",
+    "next_review": "2026-12-17",
+    "reviews": [],
+    "notes": "",
+    "doc": "https://claude.ai/artifact/HmTRNBXibTEkbsBaTFTuG4"
+  },
+  {
+    "id": "design-send-queue-batching",
+    "title": "송신 파이프라인: 세션별 송신 큐와 패킷 모아 보내기",
+    "track": "design",
+    "taught": "2026-12-03",
+    "status": "unrated",
+    "next_review": "2026-12-17",
+    "reviews": [],
+    "notes": "",
+    "doc": "https://claude.ai/artifact/HmTRNBXibTEkbsBaTFTuG4"
   }
 ]

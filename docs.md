@@ -18,3 +18,4 @@
 | 2026-11-30 | std::pmr 다형 할당자와 아레나 · 상태 동기화: 스냅샷·델타 압축과 dirty 플래그 | [Claude Docs](https://claude.ai/artifact/1z5RnjQQMq3T4CMtrveWns) |
 | 2026-12-01 | MPSC lock-free 큐 · 아이템 거래와 DB 트랜잭션 | [Claude Docs](https://claude.ai/artifact/URGQgfaLS39jfLhcC75AMC) |
 | 2026-12-02 | std::function과 타입 소거 · 무중단 배포와 핫픽스 | [Claude Docs](https://claude.ai/artifact/AKQfxGdE3my9ffvHfv2ZFn) |
+| 2026-12-03 | 메모리 정렬·패딩과 strict aliasing · 송신 큐와 패킷 모아 보내기 | [Claude Docs](https://claude.ai/artifact/HmTRNBXibTEkbsBaTFTuG4) |
